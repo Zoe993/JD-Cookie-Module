@@ -1,0 +1,9 @@
+#!name=京东Cookie获取
+#!desc=拦截京东请求，获取 pt_key/pt_pin，通知显示，复制发给助手。只读 Cookie，不改请求、不做签到。
+#!author=助手
+
+[Script]
+京东Cookie获取 = type=http-request,pattern=^https://api\.m\.jd\.com/client\.action,script-path=https://raw.githubusercontent.com/Zoe993/JD-Cookie-Module/main/JD-Cookie-Capture.js,requires-body=false
+
+[MITM]
+hostname = %APPEND% api.m.jd.com
